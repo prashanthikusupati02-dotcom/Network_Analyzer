@@ -1,0 +1,14 @@
+2026-04-10 12:01:10,369 [INFO] ============================================================
+2026-04-10 12:01:10,370 [INFO]   Automated Network Download Analyzer - SERVER
+2026-04-10 12:01:10,370 [INFO] ============================================================
+2026-04-10 12:01:10,370 [INFO]   Listening on : 10.240.28.219:12345  (all interfaces)
+2026-04-10 12:01:10,371 [INFO]   File         : test_file.bin  (10.0 MB)
+2026-04-10 12:01:10,372 [INFO]   SSL          : ENABLED (TLS 1.2+)
+2026-04-10 12:01:10,372 [INFO]   Max clients  : 10
+2026-04-10 12:01:10,372 [INFO] ============================================================
+2026-04-10 12:01:40,374 [INFO] [STATS] Total=0 | Active=0 | Failed=0 | Bytes Sent=0.0 MB
+2026-04-10 12:02:05,485 [ERROR] SSL handshake failed with ('10.240.28.219', 65270): [SSL: SSLV3_ALERT_BAD_CERTIFICATE] sslv3 alert bad certificate (_ssl.c:1020)
+2026-04-10 12:02:10,394 [INFO] [STATS] Total=0 | Active=0 | Failed=0 | Bytes Sent=0.0 MB
+2026-04-10 12:02:10,496 [ERROR] SSL handshake failed with ('10.240.28.219', 65275): [SSL: SSLV3_ALERT_BAD_CERTIFICATE] sslv3 alert bad certificate (_ssl.c:1020)
+2026-04-10 12:02:15,503 [ERROR] SSL handshake failed with ('10.240.28.219', 65285): [SSL: SSLV3_ALERT_BAD_CERTIFICATE] sslv3 alert bad certificate (_ssl.c:1020)
+2026-04-10 12:02:40,396 [INFO] [STATS] Total=0 | Active=0 | Failed=0 | Bytes Sent=0.0 MB

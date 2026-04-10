@@ -1,0 +1,58 @@
+{
+  "results": [
+    {
+      "run_id": 1,
+      "timestamp": "2026-04-10T14:38:09.695323",
+      "server_ip": "10.240.28.220",
+      "success": true,
+      "bytes": 10485760,
+      "duration_s": 13.396,
+      "speed_kbps": 764.4,
+      "speed_mbps": 6.262,
+      "error": null,
+      "attempt": 1
+    },
+    {
+      "run_id": 2,
+      "timestamp": "2026-04-10T14:38:33.183563",
+      "server_ip": "10.240.28.220",
+      "success": true,
+      "bytes": 10485760,
+      "duration_s": 18.939,
+      "speed_kbps": 540.69,
+      "speed_mbps": 4.429,
+      "error": null,
+      "attempt": 1
+    },
+    {
+      "run_id": 3,
+      "timestamp": "2026-04-10T14:39:02.187610",
+      "server_ip": "10.240.28.220",
+      "success": true,
+      "bytes": 10485760,
+      "duration_s": 10.214,
+      "speed_kbps": 1002.52,
+      "speed_mbps": 8.213,
+      "error": null,
+      "attempt": 1
+    }
+  ],
+  "analysis": {
+    "total_runs": 3,
+    "successful": 3,
+    "failed": 0,
+    "failure_rate_pct": 0.0,
+    "speed_kbps": {
+      "min": 540.69,
+      "max": 1002.52,
+      "mean": 769.2,
+      "median": 764.4,
+      "stdev": 230.95
+    },
+    "congested_hours": 0,
+    "congestion_threshold_kbps": 535.08,
+    "congested_run_ids": [],
+    "busiest_hour_run_id": 3,
+    "slowest_hour_run_id": 2
+  }
+}
